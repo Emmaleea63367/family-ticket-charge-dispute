@@ -1,0 +1,16 @@
+[
+  {
+    "id": "CO-1",
+    "order": "O-1",
+    "actor": "A-1",
+    "from_time": 480,
+    "until_time": 542
+  },
+  {
+    "id": "CO-2",
+    "order": "O-1",
+    "actor": "A-4",
+    "from_time": 542,
+    "until_time": 975
+  }
+]

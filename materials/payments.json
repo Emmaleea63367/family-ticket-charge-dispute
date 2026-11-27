@@ -1,0 +1,14 @@
+[
+  {
+    "id": "P-1",
+    "payer": "A-2",
+    "instrument": "source-12",
+    "total_cents": 7900
+  },
+  {
+    "id": "P-2",
+    "payer": "A-3",
+    "instrument": "source-15",
+    "total_cents": 5900
+  }
+]

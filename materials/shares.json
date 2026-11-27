@@ -1,0 +1,44 @@
+[
+  {
+    "id": "S-1",
+    "payment": "P-1",
+    "line": "L-10",
+    "revision": 1,
+    "cents": 3100
+  },
+  {
+    "id": "S-2",
+    "payment": "P-2",
+    "line": "L-10",
+    "revision": 1,
+    "cents": 2500
+  },
+  {
+    "id": "S-3",
+    "payment": "P-1",
+    "line": "L-11",
+    "revision": 2,
+    "cents": 2800
+  },
+  {
+    "id": "S-4",
+    "payment": "P-2",
+    "line": "L-11",
+    "revision": 2,
+    "cents": 1700
+  },
+  {
+    "id": "S-5",
+    "payment": "P-1",
+    "line": "L-12",
+    "revision": 1,
+    "cents": 2000
+  },
+  {
+    "id": "S-6",
+    "payment": "P-2",
+    "line": "L-12",
+    "revision": 1,
+    "cents": 1700
+  }
+]

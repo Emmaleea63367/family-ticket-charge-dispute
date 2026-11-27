@@ -1,0 +1,83 @@
+{
+  "parties": {
+    "fields": [
+      "id",
+      "kind",
+      "authority",
+      "subject"
+    ],
+    "references": {}
+  },
+  "lines": {
+    "fields": [
+      "id",
+      "order",
+      "product",
+      "revision",
+      "net_cents",
+      "state"
+    ],
+    "references": {}
+  },
+  "payments": {
+    "fields": [
+      "id",
+      "payer",
+      "instrument",
+      "total_cents"
+    ],
+    "references": {
+      "payer": "parties"
+    }
+  },
+  "shares": {
+    "fields": [
+      "id",
+      "payment",
+      "line",
+      "revision",
+      "cents"
+    ],
+    "references": {
+      "payment": "payments",
+      "line": "lines"
+    }
+  },
+  "coordinators": {
+    "fields": [
+      "id",
+      "order",
+      "actor",
+      "from_time",
+      "until_time"
+    ],
+    "references": {
+      "actor": "parties"
+    }
+  },
+  "claims": {
+    "fields": [
+      "id",
+      "payment",
+      "shares",
+      "actor",
+      "at"
+    ],
+    "references": {
+      "payment": "payments",
+      "actor": "parties"
+    }
+  },
+  "facts": {
+    "fields": [
+      "id",
+      "origin",
+      "target",
+      "kind",
+      "happened",
+      "arrived",
+      "cents"
+    ],
+    "references": {}
+  }
+}

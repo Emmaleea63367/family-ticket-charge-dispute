@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A-1",
+    "kind": "coordinator",
+    "authority": "booking",
+    "subject": "L881"
+  },
+  {
+    "id": "A-2",
+    "kind": "payer",
+    "authority": "bank-a",
+    "subject": "0131"
+  },
+  {
+    "id": "A-3",
+    "kind": "payer",
+    "authority": "bank-b",
+    "subject": "0131"
+  },
+  {
+    "id": "A-4",
+    "kind": "coordinator",
+    "authority": "booking",
+    "subject": "M365"
+  }
+]
