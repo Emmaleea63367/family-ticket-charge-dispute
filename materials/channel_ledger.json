@@ -1,0 +1,46 @@
+[
+  {
+    "id": "CL-1",
+    "payment": "P-1",
+    "share": "S-1",
+    "case_id": "r51",
+    "channel": "refund",
+    "stage": "accepted",
+    "cents": 1500,
+    "happened": 537,
+    "arrived": 537
+  },
+  {
+    "id": "CL-2",
+    "payment": "P-1",
+    "share": "S-1",
+    "case_id": "d81",
+    "channel": "dispute",
+    "stage": "reversed",
+    "cents": 1500,
+    "happened": 548,
+    "arrived": 580
+  },
+  {
+    "id": "CL-3",
+    "payment": "P-1",
+    "share": "S-1",
+    "case_id": "r51",
+    "channel": "refund",
+    "stage": "settled",
+    "cents": 1500,
+    "happened": 551,
+    "arrived": 589
+  },
+  {
+    "id": "CL-4",
+    "payment": "P-2",
+    "share": "S-2",
+    "case_id": "r73",
+    "channel": "refund",
+    "stage": "settled",
+    "cents": 2500,
+    "happened": 551,
+    "arrived": 581
+  }
+]

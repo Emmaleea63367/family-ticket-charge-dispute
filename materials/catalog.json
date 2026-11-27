@@ -79,5 +79,22 @@
       "cents"
     ],
     "references": {}
+  },
+  "channel_ledger": {
+    "fields": [
+      "id",
+      "payment",
+      "share",
+      "case_id",
+      "channel",
+      "stage",
+      "cents",
+      "happened",
+      "arrived"
+    ],
+    "references": {
+      "payment": "payments",
+      "share": "shares"
+    }
   }
 }
