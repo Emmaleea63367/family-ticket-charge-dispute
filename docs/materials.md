@@ -30,7 +30,7 @@ JSON 文件为 UTF-8。每张表有 `id`，该编号在所属集合中唯一。�
 所用外部记录引用为 `payment` 对应 `payments.id`、`actor` 对应 `parties.id`。
 
 ### `facts.json`
-各渠道的原始账务或票务事实。refunded 与 dispute_reversed 金额均是此次实际金额。
+各渠道的原始票务或争议受理事实。详细资金执行独立记录在 channel_ledger。
 字段为 `id`、`origin`、`target`、`kind`、`happened`、`arrived`、`cents`。
 
 ### `channel_ledger.json`

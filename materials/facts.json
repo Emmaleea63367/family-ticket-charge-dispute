@@ -25,32 +25,5 @@
     "happened": 540,
     "arrived": 541,
     "cents": null
-  },
-  {
-    "id": "E-4",
-    "origin": "bank-b",
-    "target": "S-2",
-    "kind": "refund_pending",
-    "happened": 545,
-    "arrived": 548,
-    "cents": 2500
-  },
-  {
-    "id": "E-5",
-    "origin": "bank-a",
-    "target": "S-1",
-    "kind": "dispute_reversed",
-    "happened": 548,
-    "arrived": 580,
-    "cents": 1500
-  },
-  {
-    "id": "E-6",
-    "origin": "bank-b",
-    "target": "S-2",
-    "kind": "refunded",
-    "happened": 551,
-    "arrived": 581,
-    "cents": 2500
   }
 ]
